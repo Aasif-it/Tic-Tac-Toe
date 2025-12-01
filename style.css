@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #3E8989;
+    text-align: center;
+}
+
+h2 {
+    color: #1A181B;
+    font-size: 6.5vmin;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2vmin;
+}
+
+.box {
+    background-color: #F3E5AB;
+    height: 18vmin;
+    width: 18vmin;
+    font-size: 10vmin;
+    border-style: none;
+    border-radius: 3vmin;
+    color: #1A181B;
+}
+.reset-btn{
+    background-color: #1A181B;
+    color: #E5E4E2;
+    height: 7vmin;
+    width: 20vmin;
+    border-style: none;
+    border-radius: 1.5vmin;
+}
+.new-btn{
+    background-color: #1A181B;
+    color: #E5E4E2;
+    height: 7vmin;
+    width: 20vmin;
+    border-style: none;
+    border-radius: 1.5vmin;
+}
+#msg{
+    font-size: 6vmin;
+    color: #F3E5AB;
+}
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3.5rem;
+    
+
+}
+.hide{
+   display: none;
+}
+#turn-indicator{
+   color: #1A181B;
+    font-size: 6.5vmin;
+}
+.o-style{
+    color: blue;
+    background-color: azure;
+}
+.x-style{
+    color: red;
+    background-color: rgb(218, 187, 110);
+}
